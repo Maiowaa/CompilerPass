@@ -1,4 +1,4 @@
-# QuantumGas ⚛️💨
+# QuantumGas 
 
 **An LLVM-Inspired Pass Manager for Quantum Circuits**
 
